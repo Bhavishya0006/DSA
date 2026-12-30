@@ -6,7 +6,7 @@ class Solution {
         for(int i=0;i<value.length;i++){
             while(num>=value[i]){
                 result.append(symbol[i]);
-                num = num - value[i];
+                num -= value[i];
             }
         }
         return result.toString();
